@@ -1,0 +1,1 @@
+"""Offline minimum integer check."""
