@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "k8s-minimum-check"
+version = "0.1.0"
+description = "Check that one integer is at least a stated lower bound."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["kubernetes", "integer", "minimum", "validation", "lower-bound", "cli", "offline"]
+
+[project.scripts]
+k8s-minimum-check = "k8s_minimum_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/k8s-minimum-check"
+Issues = "https://github.com/bde-labs/k8s-minimum-check/issues"
+
+[tool.setuptools]
+packages = ["k8s_minimum_check"]
